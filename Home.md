@@ -10,16 +10,16 @@ O **Med Agenda** é um sistema desenvolvido para o gerenciamento de consultas m�
 O desenvolvimento do Med Agenda foi motivado pela necessidade de otimizar o processo de agendamento em ambientes médicos, onde o gerenciamento de consultas pode ser complexo e suscetível a erros. Escolhemos desenvolver este software para oferecer uma solução prática e confiável, além de aplicar conhecimentos de padrões e princípios de projeto, adquirindo experiência em práticas essenciais para a construção de sistemas robustos.
 
 ![image](https://github.com/user-attachments/assets/20c54edf-9869-486c-b16f-4d1de1d3dd1c)
-##Logo do sistema
+ **Logo do sistema**
 
 ![Imagem do WhatsApp de 2024-10-29 à(s) 09 27 47_04062293](https://github.com/user-attachments/assets/74ff0683-dc7d-408c-9d59-82644415455f)
-##Imagem da tela Inicial do sistema
+ **Imagem da tela Inicial do sistema**
 
 ![Imagem do WhatsApp de 2024-10-29 à(s) 09 30 28_e2c0d7fa](https://github.com/user-attachments/assets/a09aa5b7-8f15-48b5-8b9d-a5ae377222d1)
-##Tela de Login.
+ ** Tela de Login.**
 
 ![Imagem do WhatsApp de 2024-10-27 à(s) 17 14 16_0d6cb28c](https://github.com/user-attachments/assets/5bcae7c4-f7f7-4234-8c3c-7ad2c8632b96)
-##Dashboard de gestão de médicos.
+ ** Dashboard de gestão de médicos.**
 
 ### Funcionalidades Principais
 - **Autenticação de Administradores**
