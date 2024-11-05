@@ -16,10 +16,10 @@ O desenvolvimento do Med Agenda foi motivado pela necessidade de otimizar o proc
  **Imagem da tela Inicial do sistema**
 
 ![Imagem do WhatsApp de 2024-10-29 à(s) 09 30 28_e2c0d7fa](https://github.com/user-attachments/assets/a09aa5b7-8f15-48b5-8b9d-a5ae377222d1)
- ** Tela de Login.**
+ **Tela de Login.**
 
 ![Imagem do WhatsApp de 2024-10-27 à(s) 17 14 16_0d6cb28c](https://github.com/user-attachments/assets/5bcae7c4-f7f7-4234-8c3c-7ad2c8632b96)
- ** Dashboard de gestão de médicos.**
+ **Dashboard de gestão de médicos.**
 
 ### Funcionalidades Principais
 - **Autenticação de Administradores**
