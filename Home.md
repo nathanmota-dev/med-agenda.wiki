@@ -1,12 +1,12 @@
 **Sistema de Gestão de Consultas Médicas**
 
 
-1. Introdução (Home)
+* 1. Introdução (Home)
 O Sistema de Gestão de Consultas Médicas é uma aplicação web desenvolvida para auxiliar clínicas e consultórios médicos na organização e no gerenciamento de suas consultas. A plataforma permite o cadastro de pacientes, médicos e consultas, fornecendo uma interface fácil de usar para gerenciar informações essenciais para o funcionamento eficiente de um ambiente médico.
 
 Para reforçar a identidade do projeto, recomenda-se a criação de uma logo personalizada, que poderá ser inserida nesta seção para enriquecer a experiência de navegação e consulta.
 
-Explicação das Opções Laterais
+* Explicação das Opções Laterais
 Dashboard: A tela principal do sistema, exibindo um resumo geral, incluindo o total de consultas, pacientes e médicos. Aqui, os usuários podem visualizar rapidamente informações relevantes sobre o estado atual do sistema.
 
 Cadastro: Área destinada ao cadastro de novos usuários, administradores ou profissionais de saúde no sistema. Esta seção permite criar contas com diferentes permissões e funções dentro da plataforma.
@@ -25,7 +25,7 @@ Logout: Encerra a sessão do usuário, levando-o de volta à tela de login, gara
 
 Essas opções laterais permitem uma navegação intuitiva e completa, facilitando o gerenciamento das informações de saúde no sistema Med Agenda.
 
-Visualização das Opções Laterais
+* Visualização das Opções Laterais
 Abaixo estão imagens que ilustram cada uma das principais opções laterais do sistema Med Agenda. Essas capturas de tela fornecem uma visão detalhada das interfaces, permitindo que o usuário compreenda melhor o layout e a funcionalidade de cada seção.
 
 Dashboard
@@ -60,14 +60,13 @@ Logout
 A opção de logout finaliza a sessão do usuário, levando-o de volta para a tela de login e garantindo a segurança dos dados ao encerrar a sessão ativa.
 
 
-2. Padrões de Projeto Utilizados
+**2. Padrões de Projeto Utilizados**
 Padrões de projeto são implementações recorrentes de soluções que resolvem problemas comuns de desenvolvimento. No Sistema de Gestão de Consultas Médicas, os padrões foram aplicados para assegurar modularidade, reduzir acoplamento e garantir a fácil manutenção do código.
 
-Injeção de Dependências (@Autowired)
+**Injeção de Dependências (@Autowired)**
 Onde: Utilizado no AdminController, AdminService, e em outros pontos da aplicação onde dependências externas são necessárias.
 Descrição: O padrão de Injeção de Dependências permite que as dependências necessárias sejam injetadas automaticamente pelo framework Spring, reduzindo o acoplamento entre as classes e melhorando a testabilidade. Com @Autowired, o Spring cria e injeta instâncias automaticamente, facilitando a modularidade e a substituição de implementações.
 Exemplo:
-
 @RestController
 public class AdminController {
     
@@ -77,15 +76,14 @@ public class AdminController {
     // Outros métodos
 }
 
-Template Method (JpaTemplate)
+**Template Method (JpaTemplate)**
 Onde: Aplicado no repositório AdminRepository e outros repositórios de entidades.
 Descrição: O Template Method é utilizado no JpaTemplate para operações padrão de persistência de dados, como salvar, atualizar, e remover registros no banco de dados. Esse padrão permite que a estrutura básica do CRUD seja definida, enquanto os detalhes específicos podem ser modificados conforme necessário.
 Exemplo:
-
 public interface AdminRepository extends JpaRepository<Admin, Long> {
     // JpaTemplate fornece métodos padrão para operações CRUD
 }
-Singleton
+**Singleton**
 Onde: Usado para gerenciar instâncias de Beans pelo Spring Framework.
 Descrição: No contexto do Spring, o Singleton é um padrão implementado automaticamente para Beans, garantindo que apenas uma instância de cada Bean seja criada durante o ciclo de vida da aplicação. Isso otimiza o uso de recursos e facilita a gestão do estado compartilhado entre múltiplos componentes da aplicação.
 Exemplo:
@@ -96,7 +94,7 @@ public class ApplicationConfig {
     // Instância única gerenciada pelo Spring
 }
 
-Factory Method - PatientFactory
+**Factory Method - PatientFactory**
 Onde: Implementado no PatientFactory.
 Descrição: Este padrão permite encapsular a criação de objetos Patient, centralizando a lógica de criação e validação. Ao utilizar uma factory, a aplicação consegue criar objetos uniformemente, sem expor a lógica complexa de criação em diferentes pontos do código.
 Exemplo:
@@ -107,7 +105,8 @@ public class PatientFactory {
         return new Patient(name, cpf);
     }
 }
-Strategy para Buscas de Médicos
+
+**Strategy para Buscas de Médicos**
 Onde: Implementado no DoctorService.
 Descrição: O padrão Strategy facilita a implementação de diferentes critérios de busca (por CRM, nome, especialidade), permitindo que o sistema adapte-se a novas necessidades de busca sem modificar o código principal. As diferentes estratégias são encapsuladas em classes distintas, promovendo a flexibilidade.
 Exemplo:
@@ -120,7 +119,8 @@ public class SearchDoctorByName implements DoctorSearchStrategy {
     // Implementação da busca por nome
 }
 
-Facade para Centralização de Operações com Consultas
+
+**Facade** para Centralização de Operações com Consultas
 Onde: ConsultationFacade, usado no ConsultationController.
 Descrição: O Facade simplifica a interação com várias operações relacionadas a consultas, como verificar a disponibilidade de médicos e agendar consultas. Ele oferece uma interface simplificada para o controle de consultas, centralizando a lógica de agendamento.
 Exemplo:
@@ -131,7 +131,7 @@ public class ConsultationFacade {
     }
 }
 
-Decorator para Marcar Consultas como Urgentes
+**Decorator** para Marcar Consultas como Urgentes
 Onde: Implementado no UrgentConsultationDecorator.
 Descrição: O Decorator permite que consultas sejam marcadas como urgentes sem alterar diretamente o objeto de consulta original, proporcionando maior flexibilidade na adição de comportamentos dinâmicos a objetos existentes.
 Exemplo:
@@ -147,7 +147,7 @@ public class UrgentConsultationDecorator extends Consultation {
     // Método para indicar consulta urgente
 }
 
-3. Princípios de Projeto
+**3. Princípios de Projeto**
 Os princípios de design foram utilizados para melhorar a manutenibilidade e escalabilidade da aplicação, evitando problemas como alto acoplamento e falta de coesão.
 
 Responsabilidade Única (SRP)
@@ -159,7 +159,7 @@ Exemplo:
 public class PatientFactory {
     // Responsável apenas pela criação de instâncias de pacientes
 }
-Aberto/Fechado (OCP)
+**Aberto/Fechado (OCP)**
 Onde Aplicado: No DoctorService, com o uso do padrão Strategy.
 Descrição: O princípio Aberto/Fechado permite que novas funcionalidades sejam adicionadas ao sistema sem modificar seu código original. No DoctorService, novas estratégias de busca podem ser adicionadas sem alterar o serviço principal.
 Exemplo:
@@ -172,7 +172,7 @@ public class DoctorService {
         this.searchStrategy = strategy;
     }
 }
-Segregação de Interfaces (ISP)
+**Segregação de Interfaces (ISP)**
 Onde Aplicado: Nas operações de histórico de consultas.
 Descrição: A Segregação de Interfaces promove interfaces especializadas, evitando que uma interface obrigue as classes a implementarem métodos desnecessários. Nesse caso, o histórico de consultas é dividido entre ConsultationHistoryCreation e ConsultationHistoryQuery.
 Exemplo:
@@ -186,8 +186,8 @@ public interface ConsultationHistoryQuery {
     List<Consultation> getHistory(Patient patient);
 }
 
-4. Tecnologias Utilizadas
-Spring Boot
+**4. Tecnologias Utilizadas**
+* Spring Boot
 O Spring Boot foi escolhido como o framework principal pela sua robustez e facilidade na criação de aplicações em Java. Ele oferece suporte nativo para integração com banco de dados, além de ferramentas para controle de dependências e injeção de dependência.
 
 Vantagens:
@@ -209,16 +209,16 @@ public class MedicalConsultationManagementApplication {
     }
 }
 
-PostgreSQL
+* PostgreSQL
 O PostgreSQL foi escolhido como banco de dados relacional, atendendo aos requisitos de persistência e consulta eficientes. Ele oferece suporte a transações e é conhecido por sua confiabilidade.
 
-5. Conclusão
+**5. Conclusão**
 Lições Aprendidas
 O projeto do Sistema de Gestão de Consultas Médicas proporcionou uma visão prática dos padrões de design e princípios de arquitetura de software. Cada padrão e princípio utilizado contribuiu para uma aplicação modular e escalável, facilitando futuras expansões.
 
 Dificuldades Encontradas
 A implementação de alguns padrões, como o Decorator e o Facade, exigiu um maior entendimento do contexto e do funcionamento geral do Spring Boot. Além disso, a configuração inicial do Spring Boot para um ambiente com PostgreSQL apresentou desafios em termos de configuração e controle de dependências.
 
-6. Autores
-Leonardo Cardoso
-Nathan Mota
+**6. Autores**
+1. Leonardo Cardoso
+2. Nathan Mota
