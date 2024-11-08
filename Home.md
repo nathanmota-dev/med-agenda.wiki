@@ -59,7 +59,7 @@ Nesta seção, é possível criar, visualizar e gerenciar consultas médicas. O 
 A opção de logout finaliza a sessão do usuário, levando-o de volta para a tela de login e garantindo a segurança dos dados ao encerrar a sessão ativa.
 
 
-**Tecnologias Utilizadas**
+**Frontend/Backend**
 
 * Backend: Desenvolvido com Hibernate para manipulação de banco de dados, facilitando a persistência e recuperação dos dados. O backend foi implantado utilizando Docker, garantindo uma implantação consistente e escalável.
 
