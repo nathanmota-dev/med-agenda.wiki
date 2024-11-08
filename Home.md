@@ -27,9 +27,6 @@ A página de login do MedAgenda permite que administradores autentiquem suas con
 ![image](https://github.com/user-attachments/assets/dfccdd1b-1b17-4d6a-9ccf-ffaafce5c648)
 * Consultas: A seção de consultas possibilita o agendamento e gerenciamento de consultas. Aqui, é possível criar novas consultas, verificar consultas já agendadas e possivelmente visualizar informações sobre consultas passadas.
 
-* Exportar Dados: Permite exportar dados do sistema, como registros de pacientes, médicos e consultas, em formatos compatíveis com outras ferramentas de análise ou backup, como Excel ou PDF.
-
-* Configurações: Na seção de configurações, o usuário pode personalizar e ajustar as preferências do sistema, como configurações de notificações, dados de perfil e opções de personalização da interface.
 
 * Logout: Encerra a sessão do usuário, levando-o de volta à tela de login, garantindo a segurança dos dados, especialmente em dispositivos compartilhados.
 
@@ -58,17 +55,57 @@ A seção de médicos permite gerenciar os registros de profissionais de saúde,
 Nesta seção, é possível criar, visualizar e gerenciar consultas médicas. O usuário pode agendar novas consultas, conferir detalhes e editar informações conforme necessário.
 
 
-* Exportar Dados
-A opção de exportação de dados permite ao usuário baixar informações em formatos comuns, como Excel ou PDF, para análise ou backup de registros do sistema.
-
-
-* Configurações
-A seção de configurações permite ajustes personalizados, incluindo configurações de notificação, dados de perfil e preferências do sistema.
-
-
 * Logout
 A opção de logout finaliza a sessão do usuário, levando-o de volta para a tela de login e garantindo a segurança dos dados ao encerrar a sessão ativa.
 
+
+**Tecnologias Utilizadas**
+
+* Backend: Desenvolvido com Hibernate para manipulação de banco de dados, facilitando a persistência e recuperação dos dados. O backend foi implantado utilizando Docker, garantindo uma implantação consistente e escalável.
+
+No backend, há uma função HelloWorld que, ao ser acessada pelo link do backend, retorna um texto para verificação do funcionamento do sistema.
+
+* Frontend: Utilizamos React para o desenvolvimento do frontend, possibilitando uma experiência interativa e dinâmica para o usuário.
+
+URLs dos Deploys
+
+**Frontend:** https://final-project-poo2.vercel.app/
+
+**Backend:** http://final-project-poo2.onrender.com/
+
+**Rotas do Backend:**
+ **Rotas da API**
+
+| Rota                             | Função               | Descrição                                                       |
+|----------------------------------|----------------------|-----------------------------------------------------------------|
+| **HelloWorld**                   |                      |                                                                 |
+| `/`                              | Hello World          | Exibe uma mensagem "Hello World".                               |
+| **Admin**                        |                      |                                                                 |
+| `/admin/login`                   | Login do Admin       | Autentica o admin com e-mail e senha.                           |
+| `/admin/create`                  | Criar Admin          | Cria um novo admin.                                             |
+| `/admin/{id}`                    | Exibir Admin         | Retorna as informações do admin pelo id.                        |
+| `/admin/{id}`                    | Deletar Admin        | Remove o admin com o id especificado.                           |
+| **Patient**                      |                      |                                                                 |
+| `/patients/create`               | Criar Paciente       | Adiciona um novo paciente.                                      |
+| `/patients/{cpf}`                | Exibir Paciente      | Retorna as informações do paciente pelo CPF.                    |
+| `/patients/list`                 | Listar Pacientes     | Retorna todos os pacientes.                                     |
+| `/patients/update/{cpf}`         | Atualizar Paciente   | Atualiza as informações do paciente com o CPF especificado.     |
+| `/patients/delete/{cpf}`         | Deletar Paciente     | Remove o paciente com o CPF especificado.                       |
+| **Doctor**                       |                      |                                                                 |
+| `/doctor/create`                 | Criar Doutor         | Adiciona um novo médico.                                        |
+| `/doctor/{crm}`                  | Atualizar Doutor     | Atualiza as informações do médico com o CRM especificado.       |
+| `/doctor/{crm}`                  | Deletar Doutor       | Remove o médico com o CRM especificado.                         |
+| `/doctor`                        | Listar Doutores      | Retorna todos os médicos.                                       |
+| `/doctor/search?crm={crm}`       | Buscar por CRM       | Pesquisa médicos pelo CRM.                                      |
+| `/doctor/search?name={name}`     | Buscar por Nome      | Pesquisa médicos pelo nome.                                     |
+| `/doctor/search?specialty={specialty}` | Buscar por Especialidade | Pesquisa médicos pela especialidade.                  |
+| **Consultation**                 |                      |                                                                 |
+| `/consultations/create`          | Agendar Consulta     | Cria uma nova consulta.                                         |
+| `/consultations/update`          | Atualizar Consulta   | Atualiza uma consulta com base nos dados fornecidos.            |
+| `/consultations/{id}`            | Exibir Consulta      | Retorna as informações da consulta pelo id.                     |
+| `/consultations/all`             | Listar Consultas     | Retorna todas as consultas.                                     |
+| `/consultations/{id}`            | Cancelar Consulta    | Cancela a consulta com o id especificado.                       |
+| `/consultations/patient-history/{cpf}` | Histórico do Paciente | Retorna o histórico de consultas de um paciente pelo CPF.|
 
 **2. Padrões de Projeto Utilizados**
 Padrões de projeto são implementações recorrentes de soluções que resolvem problemas comuns de desenvolvimento. No Sistema de Gestão de Consultas Médicas, os padrões foram aplicados para assegurar modularidade, reduzir acoplamento e garantir a fácil manutenção do código.
