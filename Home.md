@@ -107,6 +107,8 @@ URLs dos Deploys
 | `/consultations/{id}`            | Cancelar Consulta    | Cancela a consulta com o id especificado.                       |
 | `/consultations/patient-history/{cpf}` | Histórico do Paciente | Retorna o histórico de consultas de um paciente pelo CPF.|
 
+
+
 **2. Padrões de Projeto Utilizados**
 Padrões de projeto são implementações recorrentes de soluções que resolvem problemas comuns de desenvolvimento. No Sistema de Gestão de Consultas Médicas, os padrões foram aplicados para assegurar modularidade, reduzir acoplamento e garantir a fácil manutenção do código.
 
