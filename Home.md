@@ -4,18 +4,27 @@
 * Introdução (Home)
 O Sistema de Gestão de Consultas Médicas é uma aplicação web desenvolvida para auxiliar clínicas e consultórios médicos na organização e no gerenciamento de suas consultas. A plataforma permite o cadastro de pacientes, médicos e consultas, fornecendo uma interface fácil de usar para gerenciar informações essenciais para o funcionamento eficiente de um ambiente médico.
 
-Para reforçar a identidade do projeto, recomenda-se a criação de uma logo personalizada, que poderá ser inserida nesta seção para enriquecer a experiência de navegação e consulta.
+
+**Página de Login - MedAgenda**
+A página de login do MedAgenda permite que administradores autentiquem suas contas. Com uma interface amigável, o usuário pode inserir seu e-mail e senha, além de optar por "Lembrar-me" para logins futuros. Caso o usuário não possua uma conta, há um link para registro. Ao clicar em "Login", o sistema processa as credenciais e redireciona o usuário ao dashboard em caso de sucesso. 
+![image](https://github.com/user-attachments/assets/31d79f43-271a-47a6-9377-8b0e75e54922)
+
 
 * Explicação das Opções Laterais
-
+![image](https://github.com/user-attachments/assets/37c6d455-bbff-4268-a921-4a615474a749)
 * Dashboard: A tela principal do sistema, exibindo um resumo geral, incluindo o total de consultas, pacientes e médicos. Aqui, os usuários podem visualizar rapidamente informações relevantes sobre o estado atual do sistema.
 
+
+![image](https://github.com/user-attachments/assets/5bb89fb9-ce90-4ceb-8a55-fb69741eed32)
 * Cadastro: Área destinada ao cadastro de novos usuários, administradores ou profissionais de saúde no sistema. Esta seção permite criar contas com diferentes permissões e funções dentro da plataforma.
 
+![image](https://github.com/user-attachments/assets/51990b09-d31f-4bef-a146-4d90a9f6bbb2)
 * Pacientes: Permite visualizar, adicionar e gerenciar informações de pacientes. Inclui o histórico de consultas e dados de contato, facilitando o acompanhamento dos pacientes cadastrados no sistema.
 
+![image](https://github.com/user-attachments/assets/308172da-dd62-4642-ae49-1e834ad8babc)
 * Médicos: Similar à seção de pacientes, esta área permite gerenciar o cadastro de médicos, visualizando especialidades, horários de atendimento e outros detalhes importantes.
 
+![image](https://github.com/user-attachments/assets/dfccdd1b-1b17-4d6a-9ccf-ffaafce5c648)
 * Consultas: A seção de consultas possibilita o agendamento e gerenciamento de consultas. Aqui, é possível criar novas consultas, verificar consultas já agendadas e possivelmente visualizar informações sobre consultas passadas.
 
 * Exportar Dados: Permite exportar dados do sistema, como registros de pacientes, médicos e consultas, em formatos compatíveis com outras ferramentas de análise ou backup, como Excel ou PDF.
