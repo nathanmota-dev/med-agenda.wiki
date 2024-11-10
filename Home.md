@@ -108,6 +108,27 @@ URLs dos Deploys
 | `/consultations/patient-history/{cpf}` | Histórico do Paciente | Retorna o histórico de consultas de um paciente pelo CPF.|
 
 
+**Modelagem do banco de dados**
+Essa é a modelagem do banco de dados, foi escolhido PostgreSQL onde a tabela admin serve apenas para login e as tabelas Paciente, Médico e Consultas são conectadas porque para uma consulta é necessário um Paciente e um Médico e o Sistema faz essa verificação, onde só é possível cadastrar uma consulta com esse requisito, como podemos verificar nas próximas imagens do banco.
+
+![Imagem do WhatsApp de 2024-11-10 à(s) 04 34 58_7a8f4ba6](https://github.com/user-attachments/assets/49c6635d-0c2f-48c0-84f3-d17e73d00f10)
+
+
+**Persistência de dados:**
+
+Admin:
+![Imagem do WhatsApp de 2024-11-10 à(s) 04 33 42_3d18a29f](https://github.com/user-attachments/assets/51a848df-031e-480f-a825-179ffebd0e7d)
+
+Consulta:
+![Imagem do WhatsApp de 2024-11-10 à(s) 04 33 56_3e76eff5](https://github.com/user-attachments/assets/76aa57a6-f9a6-40a6-8b66-a861cdfa3944)
+
+Doutor:
+![Imagem do WhatsApp de 2024-11-10 à(s) 04 34 12_3f6d249d](https://github.com/user-attachments/assets/7152c47e-25e8-47a4-903a-2f3964b15a82)
+
+Pacientes:
+![Imagem do WhatsApp de 2024-11-10 à(s) 04 34 27_4510777e](https://github.com/user-attachments/assets/34d3ff64-ae0b-4060-85cd-305882d3209c)
+
+
 
 **2. Padrões de Projeto Utilizados**
 Padrões de projeto são implementações recorrentes de soluções que resolvem problemas comuns de desenvolvimento. No Sistema de Gestão de Consultas Médicas, os padrões foram aplicados para assegurar modularidade, reduzir acoplamento e garantir a fácil manutenção do código.
